@@ -27,6 +27,20 @@ chezmoi apply
 alacritty, fcitx5, git, goneovim, Herdr, homebrew, ibus, mozc, nvim, PowerShell,
 rclone, rumdl, sheldon, tealdeer, wezterm, zathura, zellij, zsh
 
+### 標準的な配置でないツール
+
+大半のツールは `~/.config/<tool>/` へ配備されます。次のツールは配置先が異なります。
+
+| ツール | 配置先 |
+| :-- | :-- |
+| alacritty | Linux/macOS: `~/.config/alacritty/`、Windows: `%APPDATA%\alacritty\` |
+| Herdr | Linux/macOS: `~/.config/herdr/`、Windows: `%APPDATA%\herdr\` |
+| nvim | Linux/macOS: `~/.config/nvim/`、Windows: `%LOCALAPPDATA%\nvim\` |
+| rumdl | Linux/macOS: `~/.config/rumdl/`、Windows: `%APPDATA%\rumdl\` |
+| PowerShell | Windows: `%USERPROFILE%\Documents\PowerShell\` |
+| APM | `~/.apm/apm.yml` |
+| rclone | `~/.config/rclone/rclone.env` と `~/.config/systemd/user/rclone-googledrive.service` |
+
 配備の対象・規模は `~/.config/chezmoi/chezmoi.toml` の
 `role`(`desktop` / `server`)と `variant`(`full` / `minimal`)で制御する。
 実験的ツール(rclone / fcitx / ibus / mozc)は `experimental.<tool>` で個別に opt-in する。
