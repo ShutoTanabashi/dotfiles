@@ -89,23 +89,21 @@ chezmoi 移行後のシークレット(API キー、トークン等)の管理方
     取得時は `rclone config reconnect gdrive:` でブラウザ認証し、
     生成された`rclone.conf`の`token`行を確認する。
 
-### OpenCode API key
+### シェル起動時に読み込む環境変数
 
--   `opencode_api_key`は設定ファイルへ展開せず、シェル起動時に
-    keyringまたはgopassから取得する。
--   取得元はOSごとに次のとおり。
-    -   zsh(Linux/macOS): `.secrets.backend`の指定に従いkeyringまたはgopassから取得する
-    （未指定時はgopass、次にkeyringの順で自動判定）。
-    -   PowerShell(Windows): OSの資格情報マネージャーのみを使用する
-    （`chezmoi secret keyring get --service=dotfiles --user=opencode_api_key`）。
--   未登録・backend不在・取得失敗時は`OPENCODE_API_KEY`を設定せず、
-    シェル起動は継続する。
--   keyringへの登録は次のコマンドを使用する。
-    値をシェル履歴へ残すため`--value`は使わない。
+-   対象のキーは設定ファイルへ展開せず、シェル起動時に keyring または gopass から取得する。
+-   取得元は「取得先と解決順序」に従う。
+    -   zsh(Linux/macOS): `.secrets.backend` の指定に従う（未指定時は自動判定）。
+    -   PowerShell(Windows): OS の資格情報マネージャーのみを使用する（`chezmoi secret keyring get`）。
+-   未登録・backend 不在・取得失敗時は該当する環境変数を設定せず、シェル起動は継続する
+    （テンプレート展開時の loud fail とは異なる）。
+-   keyring への登録は `chezmoi secret keyring set --service=dotfiles --user=<key>` を使用する
+    （値をシェル履歴へ残すため `--value` は使わない）。
 
-    ```sh
-    chezmoi secret keyring set --service=dotfiles --user=opencode_api_key
-    ```
+| キー | 設定される環境変数 |
+| --- | --- |
+| `opencode_api_key` | `OPENCODE_API_KEY` |
+| `github_token` | `GITHUB_PERSONAL_ACCESS_TOKEN`, `GH_TOKEN` |
 
 ## 参考
 
