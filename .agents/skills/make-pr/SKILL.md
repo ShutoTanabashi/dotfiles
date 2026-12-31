@@ -60,7 +60,7 @@ PR body には最低限次を入れる。
 
 ### 6. Create the PR and inherit metadata
 
-GitHub integration または `gh` CLI を使って PR を作成する。
+利用可能な GitHub 連携を使って PR を作成する。
 base branch はリポジトリ既定の branch を使い、ユーザー指定がある場合だけ変更する。
 
 PR 作成時または直後の更新で、元 issue の assignee と label を PR に反映する。
@@ -76,7 +76,7 @@ issue に assignee や label がない場合は、その事実をそのまま扱
 -   PR URL
 -   採用した issue 番号
 
-そのうえで、 `gh` コマンドを利用して該当 PR をブラウザで開く。
+そのうえで、可能なら `gh pr view --web` などで該当 PR をブラウザで開く。
 
 ## Practical Rules
 

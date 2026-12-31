@@ -17,6 +17,23 @@ if (-not $env:OPENCODE_API_KEY) {
 	Remove-Variable opencodeApiKey
 }
 
+# Load the GitHub Personal Access Token from the OS credential manager.
+if (-not $env:GITHUB_PERSONAL_ACCESS_TOKEN -or -not $env:GH_TOKEN) {
+	$githubToken = ""
+	if (Get-Command chezmoi -ErrorAction SilentlyContinue) {
+		$githubToken = (chezmoi secret keyring get --service=dotfiles --user=github_token 2>$null)
+	}
+	if ($githubToken) {
+		if (-not $env:GITHUB_PERSONAL_ACCESS_TOKEN) {
+			$env:GITHUB_PERSONAL_ACCESS_TOKEN = $githubToken
+		}
+		if (-not $env:GH_TOKEN) {
+			$env:GH_TOKEN = $githubToken
+		}
+	}
+	Remove-Variable githubToken
+}
+
 # All package upgrade
 function allupgrade() {
 	Write-Host "# scoop" -ForegroundColor Magenta

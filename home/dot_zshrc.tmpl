@@ -137,6 +137,31 @@ if [[ -z "${OPENCODE_API_KEY:-}" ]]; then
 	unset _opencode_api_key
 fi
 
+# Load GitHub Personal Access Token at shell startup without storing it in this file.
+if [[ -z "${GITHUB_PERSONAL_ACCESS_TOKEN:-}" || -z "${GH_TOKEN:-}" ]]; then
+	_github_token=""
+{{ if eq $secretBackend "gopass" }}
+	if (( $+commands[gopass] )); then
+		_github_token="$(gopass show -o dotfiles/github_token 2>/dev/null)"
+	fi
+{{ else if eq $secretBackend "keyring" }}
+	if (( $+commands[chezmoi] )); then
+		_github_token="$(chezmoi secret keyring get --service=dotfiles --user=github_token 2>/dev/null)"
+	fi
+{{ else }}
+	if (( $+commands[gopass] )); then
+		_github_token="$(gopass show -o dotfiles/github_token 2>/dev/null)"
+	elif (( $+commands[chezmoi] )); then
+		_github_token="$(chezmoi secret keyring get --service=dotfiles --user=github_token 2>/dev/null)"
+	fi
+{{ end }}
+	if [[ -n "$_github_token" ]]; then
+		[[ -z "${GITHUB_PERSONAL_ACCESS_TOKEN:-}" ]] && export GITHUB_PERSONAL_ACCESS_TOKEN="$_github_token"
+		[[ -z "${GH_TOKEN:-}" ]] && export GH_TOKEN="$_github_token"
+	fi
+	unset _github_token
+fi
+
 # User-local executable paths.
 typeset -U path PATH
 path=("$HOME/.local/bin" $path)
