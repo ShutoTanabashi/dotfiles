@@ -2,10 +2,7 @@
 
 このディレクトリは chezmoi で管理されています。
 
-- 展開先: Windows の `%USERPROFILE%\Documents\PowerShell\` (pwsh 7 の CurrentUserCurrentHost profile)
-- Source state: `home/Documents/PowerShell/` 配下
-- Windows 以外では `.chezmoiignore` で配備対象外になります。
-- 直接 `%USERPROFILE%\Documents\PowerShell\` 配下を編集しないでください。編集は source state で行い `chezmoi apply` で反映してください。
+- 直接展開先を編集しないでください。編集は source state で行い `chezmoi apply` で反映してください。
 
 ## 設定値
 
