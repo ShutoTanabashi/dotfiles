@@ -4,6 +4,7 @@
 {{- if and (hasKey . "secrets") (hasKey .secrets "backend") -}}
 {{-   $secretBackend = .secrets.backend -}}
 {{- end -}}
+# >>> chezmoi 管理下: このファイルは chezmoi で管理されています。直接編集せず、source state を編集して `chezmoi apply` で反映してください。
 # Load zsh plugins when sheldon is available and configured.
 if (( $+commands[sheldon] )) && [[ -f "$HOME/.config/sheldon/plugins.toml" ]]; then
 	eval "$(sheldon source)"
@@ -193,3 +194,4 @@ zipwin() {
 
 	7z l -- "$zip_name"
 }
+# <<< ここまで chezmoi 管理下。以降に追記された内容は chezmoi の管理範囲外です。
