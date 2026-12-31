@@ -22,6 +22,7 @@ README.md
 .config/sheldon{{ end }}
 {{ if ne .chezmoi.os "windows" }}Documents/PowerShell{{ end }}
 {{ if or (ne .chezmoi.os "linux") (not .experimental.rclone) }}.config/rclone/rclone.env
+.config/rclone/AGENTS.md
 .config/systemd/user/rclone-googledrive.service{{ end }}
 {{ if or (ne .chezmoi.os "linux") (ne .role "desktop") (not (or .experimental.fcitx .experimental.ibus)) }}.xprofile{{ end }}
 {{ if or (ne .chezmoi.os "linux") (ne .role "desktop") (not .experimental.mozc) }}.local/share/applications/mozc_tool.desktop{{ end }}
