@@ -16,10 +16,7 @@
 ## ツールとマネージャー
 
 ツールごとにどの OS でどのパッケージマネージャーを使うかは
-[package-manager-matrix.csv](package-manager-matrix.csv) で管理する。配布のあるツールは
-OS 固有のマネージャーを優先し、cargo 製ツールや配布のないツールは Cargo に委ねる。
-Windows では winget ＞ cargo ＞ scoop、それ以外は OS 固有マネージャー ＞ cargo の
-順に優先し、配布が古いものは Cargo に寄せる。
+[package-sources.csv](package-sources.csv) で管理する。
 
 ## プロファイルの合成
 
