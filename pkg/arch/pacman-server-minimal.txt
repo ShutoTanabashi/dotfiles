@@ -23,10 +23,9 @@ lua51
 luarocks
 man-db
 man-pages
+mise
 neovim
 nftables
-nodejs
-npm
 p7zip
 pacman-contrib
 perl-file-mimeinfo

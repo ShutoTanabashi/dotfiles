@@ -1,5 +1,6 @@
 Git.Git
 ImageMagick.ImageMagick
+jdx.mise
 Microsoft.PowerShell
 Microsoft.VisualStudio.2022.BuildTools
 rvben.rumdl

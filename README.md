@@ -24,7 +24,7 @@ chezmoi apply
 
 ## 管理するツール
 
-alacritty, fcitx5, git, goneovim, Herdr, homebrew, ibus, mozc, nvim, PowerShell,
+alacritty, fcitx5, git, goneovim, Herdr, homebrew, ibus, mise, mozc, nvim, PowerShell,
 rclone, rumdl, sheldon, tealdeer, wezterm, zathura, zellij, zsh
 
 ### 標準的な配置でないツール

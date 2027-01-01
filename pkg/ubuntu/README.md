@@ -51,14 +51,6 @@ Ubuntu のパッケージには `gibo` がないため、Go で導入する。
 go install github.com/simonwhitaker/gibo@latest
 ```
 
-## Marp
-
-Marp CLI は npm で導入する。
-
-```sh
-npm install -g @marp-team/marp-cli
-```
-
 ## WezTerm
 
 公式リリースの Ubuntu 向け `.deb` パッケージをダウンロードして導入する。

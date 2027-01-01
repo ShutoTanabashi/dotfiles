@@ -18,11 +18,10 @@ imagemagick
 libsixel
 lua
 luarocks
-marp-cli
 md-tui
 microsoft/apm/apm
+mise
 neovim
-node
 p7zip
 rumdl
 ripgrep
