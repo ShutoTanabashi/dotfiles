@@ -1,0 +1,4 @@
+[tools]
+node = "lts"
+"npm:@marp-team/marp-cli" = "latest"
+"npm:neovim" = "latest"
