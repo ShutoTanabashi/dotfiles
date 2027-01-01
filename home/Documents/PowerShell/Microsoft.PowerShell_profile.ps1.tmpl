@@ -5,6 +5,21 @@ chcp 65001 | Out-Null
 Set-Alias exa Get-ChildItem
 Set-Alias vi nvim
 
+# Prepend mise shims for Node.js and npm-managed CLI tools.
+$miseDataDir = if ($env:MISE_DATA_DIR) {
+	$env:MISE_DATA_DIR
+} elseif ($env:LOCALAPPDATA) {
+	Join-Path $env:LOCALAPPDATA 'mise'
+}
+if ($miseDataDir) {
+	$miseShims = Join-Path $miseDataDir 'shims'
+	if (Test-Path $miseShims) {
+		$env:PATH = "$miseShims;$env:PATH"
+	}
+	Remove-Variable miseShims
+}
+Remove-Variable miseDataDir
+
 # Load the OpenCode API key from the OS credential manager.
 if (-not $env:OPENCODE_API_KEY) {
 	$opencodeApiKey = ""
