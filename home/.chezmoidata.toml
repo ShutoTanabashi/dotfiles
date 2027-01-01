@@ -31,7 +31,6 @@ markdown_preview = "preview"
 
 [nvim.languages]
 rust = false
-tex = false
 
 [nvim.llm]
 enabled = false
