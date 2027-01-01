@@ -13,7 +13,6 @@ fastfetch
 fd-find
 fzf
 gh
-ghostscript
 git
 git-delta
 golang
@@ -26,7 +25,6 @@ rclone
 ripgrep
 p7zip-full
 tealdeer
-texlive-full
 tmux
 tree
 tre-command

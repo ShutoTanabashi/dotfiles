@@ -6,7 +6,6 @@ apm,brew,aur,installer,scoop
 archlinux-wallpaper,,pacman,,
 base-devel,,pacman,,
 bat,brew,pacman,apt,scoop
-biber,,pacman,,
 blueberry,,pacman,,
 bluez,,pacman,,
 bluez-utils,,pacman,,
@@ -42,7 +41,6 @@ foxit-pdf-reader,,,,scoop
 fzf,brew,pacman,apt,scoop
 gdrive,,aur,,
 gh,brew,pacman,apt,scoop
-ghostscript,,pacman,apt,
 gibo,brew,aur,installer,scoop
 git,brew,pacman,apt,winget
 glow,,pacman,snap,
@@ -107,7 +105,6 @@ sumatrapdf,,,,winget
 swww,,pacman,,
 tealdeer,brew,pacman,apt,
 terminal-icons,,,,scoop
-texlive,,pacman,apt,
 thunderbird,,,,winget
 tmux,,pacman,apt,
 tre-command,brew,aur,apt,

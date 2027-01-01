@@ -74,7 +74,6 @@ PACKAGE_ALIASES = {
     "rumdl": ("rvben.rumdl",),
     "steam": ("Valve.Steam",),
     "sumatrapdf": ("SumatraPDF.SumatraPDF",),
-    "texlive": ("texlive-full", "texlive-langgreek", "texlive-langjapanese"),
     "thunderbird": ("Mozilla.Thunderbird.ja",),
     "tree-sitter-cli": ("tree-sitter.tree-sitter-cli",),
     "vim": ("vim-common",),
