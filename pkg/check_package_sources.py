@@ -22,6 +22,7 @@ MANAGERS = {
     "winget",
     "msys2",
     "cargo",
+    "npm",
     "installer",
 }
 PROFILES = {
@@ -38,12 +39,13 @@ PACKAGE_ALIASES = {
     "7zip": ("p7zip", "p7zip-full"),
     "adobe-acrobat-reader": ("Adobe.Acrobat.Reader.64-bit",),
     "alacritty": ("Alacritty.Alacritty",),
-    "apm": ("microsoft/apm/apm",),
+    "apm": ("microsoft/apm/apm", "apm-bin"),
     "clang": (
         "clangd",
         "mingw-w64-ucrt-x86_64-clang",
         "mingw-w64-ucrt-x86_64-clang-tools-extra",
     ),
+    "chezmoi": ("twpayne.chezmoi",),
     "coretemp": ("ALCPU.CoreTemp",),
     "crystaldiskinfo": ("CrystalDewWorld.CrystalDiskInfo.ShizukuEdition",),
     "deepl": ("DeepL.DeepL",),
@@ -77,8 +79,9 @@ PACKAGE_ALIASES = {
     "tree-sitter-cli": ("tree-sitter.tree-sitter-cli",),
     "vim": ("vim-common",),
     "visual-studio-build-tools": ("Microsoft.VisualStudio.2022.BuildTools",),
+    "vivaldi": ("VivaldiTechnologies.Vivaldi",),
     "vlc": ("VideoLAN.VLC",),
-    "vscode": ("visual-studio-code-bin", "Microsoft.VisualStudioCode"),
+    "vscode": ("visual-studio-code", "visual-studio-code-bin", "Microsoft.VisualStudioCode"),
     "wezterm": ("wez.wezterm",),
     "zathura": ("zathura-pdf-mupdf", "zathura-pdf-poppler"),
     "zoom": ("Zoom.Zoom",),
@@ -88,7 +91,11 @@ PACKAGE_ALIASES = {
 DOCUMENTED_ONLY = {
     ("apm", "ubuntu", "installer"),
     ("apm", "windows", "scoop"),
+    ("gibo", "ubuntu", "installer"),
+    ("herdr", "ubuntu", "installer"),
     ("herdr", "windows", "installer"),
+    ("marp", "ubuntu", "npm"),
+    ("wezterm", "ubuntu", "installer"),
 }
 
 

@@ -5,7 +5,9 @@ chezmoi
 clang
 clangd
 cmake
+cpufetch
 curl
+delta
 eza
 fastfetch
 fd-find
@@ -13,7 +15,9 @@ fzf
 gh
 ghostscript
 git
+git-delta
 golang
+imagemagick
 lua5.1
 luarocks
 nodejs

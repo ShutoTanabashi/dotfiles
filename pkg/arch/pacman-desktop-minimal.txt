@@ -17,6 +17,7 @@ pipewire-pulse
 qt6-wayland
 seahorse
 vivaldi
+vlc
 wezterm
 wl-clipboard
 xdg-user-dirs
