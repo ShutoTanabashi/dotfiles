@@ -7,7 +7,7 @@
 desktop / full の例。各 profile の合成規則は [../README.md](../README.md) を参照する。
 
 ```powershell
-Get-Content scoop-server-minimal.txt, scoop-server-full.txt, scoop-desktop-minimal.txt, scoop-desktop-full.txt |
+Get-Content scoop-server-minimal.txt, scoop-server-full.txt, scoop-desktop-full.txt |
   ForEach-Object { scoop install $_ }
 Get-Content winget-server-minimal.txt, winget-desktop-minimal.txt |
   ForEach-Object { winget install --id $_ --exact }

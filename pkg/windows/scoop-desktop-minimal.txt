@@ -1,2 +1,0 @@
-foxit-pdf-reader
-okular

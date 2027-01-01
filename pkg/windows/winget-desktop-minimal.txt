@@ -7,7 +7,6 @@ ALCPU.CoreTemp
 Google.Chrome
 Google.GoogleDrive
 Alacritty.Alacritty
-Adobe.Acrobat.Reader.64-bit
 Zoom.Zoom
 wez.wezterm
 Valve.Steam

@@ -1,6 +1,5 @@
 tool,macos,arch,ubuntu,windows
 7zip,brew,pacman,apt,scoop
-adobe-acrobat-reader,,,,winget
 alacritty,brew,pacman,apt,winget
 apm,brew,aur,installer,scoop
 archlinux-wallpaper,,pacman,,
@@ -37,7 +36,6 @@ fcitx5-qt,,pacman,,
 fd,brew,pacman,apt,scoop
 firefox,,pacman,,winget
 font-manager,,pacman,,
-foxit-pdf-reader,,,,scoop
 fzf,brew,pacman,apt,scoop
 gdrive,,aur,,
 gh,brew,pacman,apt,scoop
@@ -78,7 +76,6 @@ noto-fonts-cjk,,pacman,,
 noto-fonts-emoji,,pacman,,
 noto-fonts-extra,,pacman,,
 nvy,,,,scoop
-okular,,,,scoop
 pacman-contrib,,pacman,,
 pavucontrol,,pacman,,
 perl,,,,scoop
@@ -129,7 +126,7 @@ wofi,,pacman,,
 xdg-user-dirs,,pacman,,
 xdg-utils,,pacman,,
 xdotool,,pacman,apt,
-zathura,,pacman,apt,
+zathura,,pacman,,
 zed,,pacman,,
 zellij,brew,pacman,apt,scoop
 zoom,,,,winget

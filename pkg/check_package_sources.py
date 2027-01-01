@@ -37,7 +37,6 @@ PROFILES = {
 # The canonical tool itself is accepted implicitly and does not need an entry.
 PACKAGE_ALIASES = {
     "7zip": ("p7zip", "p7zip-full"),
-    "adobe-acrobat-reader": ("Adobe.Acrobat.Reader.64-bit",),
     "alacritty": ("Alacritty.Alacritty",),
     "apm": ("microsoft/apm/apm", "apm-bin"),
     "clang": (
@@ -82,7 +81,7 @@ PACKAGE_ALIASES = {
     "vlc": ("VideoLAN.VLC",),
     "vscode": ("visual-studio-code", "visual-studio-code-bin", "Microsoft.VisualStudioCode"),
     "wezterm": ("wez.wezterm",),
-    "zathura": ("zathura-pdf-mupdf", "zathura-pdf-poppler"),
+    "zathura": ("zathura-pdf-mupdf",),
     "zoom": ("Zoom.Zoom",),
 }
 
