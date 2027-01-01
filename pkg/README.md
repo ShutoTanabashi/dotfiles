@@ -13,6 +13,14 @@
 | `arch/` | Arch Linux（WSL を含む） | pacman、AUR ヘルパー |
 | `windows/` | Windows | Scoop、winget、MSYS2 |
 
+## ツールとマネージャー
+
+ツールごとにどの OS でどのパッケージマネージャーを使うかは
+[package-manager-matrix.csv](package-manager-matrix.csv) で管理する。配布のあるツールは
+OS 固有のマネージャーを優先し、cargo 製ツールや配布のないツールは Cargo に委ねる。
+Windows では winget ＞ cargo ＞ scoop、それ以外は OS 固有マネージャー ＞ cargo の
+順に優先し、配布が古いものは Cargo に寄せる。
+
 ## プロファイルの合成
 
 ファイル名は `<manager>-<role>-<variant>.txt` とする。存在するファイルだけを、次の
@@ -29,4 +37,4 @@
 表示・デスクトップ連携の差分、`*-full` は対応する chezmoi full 構成の追加分だけを
 持つ。したがって desktop は server の、full は minimal のスーパーセットになる。
 
-各 OS の導入コマンドと手動手順は、配下の README を参照する。
+各 OS・共通領域の導入コマンドと手動手順は、配下の README を参照する。

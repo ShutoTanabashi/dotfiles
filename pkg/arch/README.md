@@ -27,3 +27,13 @@ AUR ヘルパーを使い、pacman と同じプロファイル順で導入する
 cat aur-server-minimal.txt aur-desktop-minimal.txt aur-desktop-full.txt | \
   xargs -r paru -S --needed
 ```
+
+## Cargo
+
+`common/cargo-server-minimal.txt` と `cargo-server-minimal.txt` のツールを Cargo で
+導入する。
+
+```sh
+cat ../common/cargo-server-minimal.txt cargo-server-minimal.txt | \
+  xargs -r cargo install
+```

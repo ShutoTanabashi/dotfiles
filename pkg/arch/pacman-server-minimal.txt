@@ -30,13 +30,13 @@ perl-file-mimeinfo
 python-pynvim
 ripgrep
 rclone
+rumdl
 sheldon
 sudo
 tealdeer
 texlive
 texlive-langgreek
 texlive-langjapanese
-tree-sitter-cli
 tmux
 vim
 wget
