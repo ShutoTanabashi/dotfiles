@@ -1,6 +1,10 @@
+alacritty
 bat
+chafa
 chezmoi
+cmake
 cpufetch
+delta
 eza
 fastfetch
 fd
@@ -8,10 +12,16 @@ fzf
 gh
 gibo
 git
+google-chrome
 herdr
+imagemagick
 libsixel
+lua
+luarocks
+marp-cli
 md-tui
 microsoft/apm/apm
+neovim
 node
 p7zip
 rumdl

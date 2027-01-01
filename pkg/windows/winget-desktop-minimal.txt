@@ -19,3 +19,4 @@ Rufus.Rufus
 SumatraPDF.SumatraPDF
 DeepL.DeepL
 Microsoft.VisualStudioCode
+VivaldiTechnologies.Vivaldi

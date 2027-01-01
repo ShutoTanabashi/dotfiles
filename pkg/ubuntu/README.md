@@ -35,3 +35,35 @@ apm --version
 
 APM の管理方針は
 [../../docs/apm.md](../../docs/apm.md) を参照する。
+
+## Herdr
+
+Herdr は公式インストーラーを使用して導入する。
+
+```sh
+curl -fsSL https://herdr.dev/install.sh | sh
+```
+
+## Gibo
+
+Ubuntu のパッケージには `gibo` がないため、Go で導入する。
+
+```sh
+go install github.com/simonwhitaker/gibo@latest
+```
+
+## Marp
+
+Marp CLI は npm で導入する。
+
+```sh
+npm install -g @marp-team/marp-cli
+```
+
+## WezTerm
+
+公式リリースの Ubuntu 向け `.deb` パッケージをダウンロードして導入する。
+
+```sh
+sudo apt install ./wezterm-*.Ubuntu*.deb
+```

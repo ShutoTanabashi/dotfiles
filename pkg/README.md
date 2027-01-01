@@ -16,7 +16,16 @@
 ## ツールとマネージャー
 
 ツールごとにどの OS でどのパッケージマネージャーを使うかは
-[package-sources.csv](package-sources.csv) で管理する。
+[package-sources.csv](package-sources.csv) で管理する。`tool` は OS 間で共通の
+ツール名に正規化し（例: `fd-find` は `fd`、`github-cli` は `gh`）、空欄はその OS では
+導入しないことを表す。値は各 OS のパッケージマネージャー名のほか、手順書で導入する
+場合は `installer`、npm で導入する場合は `npm` とする。
+
+一覧を変更したら、CSV との整合性を検証する。
+
+```sh
+python3 pkg/check_package_sources.py
+```
 
 ## プロファイルの合成
 

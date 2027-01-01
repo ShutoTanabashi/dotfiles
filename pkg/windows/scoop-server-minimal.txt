@@ -1,12 +1,14 @@
 7zip
 bat
 cacert
+chafa
 cmake
 cpufetch
 dark
 delta
 fastfetch
 fd
+fzf
 gh
 gibo
 go

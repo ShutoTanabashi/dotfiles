@@ -1,1 +1,4 @@
+visual-studio-code
+vivaldi
+wezterm
 zellij
