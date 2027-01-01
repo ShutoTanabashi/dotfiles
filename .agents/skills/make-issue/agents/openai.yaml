@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Issue"
+  short_description: "テンプレートに沿って Issue を立てる"
+  default_prompt: "Use $make-issue to create a GitHub issue using the repository template."
