@@ -105,7 +105,7 @@ zshでは次の分担を使用する。
 
 -   Debian / Ubuntuの`batcat` aliasはdistributionで生成を限定し、生成後も
     `bat`と`batcat`の有無を確認する。
--   Homebrew / OpenJDK / Ruby / SkimはmacOSだけへ生成し、各実体を起動時に確認する。
+-   Homebrew / OpenJDK / RubyはmacOSだけへ生成し、各実体を起動時に確認する。
 -   CUDAはLinuxだけへ生成し、`/opt/cuda`が存在する場合だけ環境変数を設定する。
 -   WINHOME / WSLgはWSLだけへ生成し、machine dataとsocketを起動時に確認する。
 -   eza、sheldon、pyenv等のOS非依存な任意ツールは、zsh起動時の検出だけで制御する。
@@ -131,16 +131,16 @@ zshでは次の分担を使用する。
     Unix 系配置先(`.config/*`)は `.chezmoiignore` で除外される。
 -   PowerShell プロファイルは `Documents/PowerShell/` に配備される。msys2 の bash
     パスは `.chezmoidata.toml` の `[powershell]` で既定値を持つ。
--   zsh・zathura・systemd ユニット(rclone)は Windows では配備されない。
+-   zsh・systemd ユニット(rclone)は Windows では配備されない。
 -   git の credential helper は `manager`(Git Credential Manager)へ分岐する。
--   WSL(Linux)では `sumatrapdf.sh` が配備され、zsh に WSL 固有の WINHOME /
-    WSLg 処理が生成される(`init` 時に Windows home パスを入力)。
+-   WSL(Linux)では zsh に WSL 固有の WINHOME / WSLg 処理が生成される
+    (`init` 時に Windows home パスを入力)。
 -   **未検証**: 実機での apply・各アプリの起動確認(テンプレートのレンダリング
     論理は `execute-template` で確認済み)。
 
 ### macOS
 
--   zsh に Homebrew / OpenJDK / Ruby / Skim 向けの処理が生成される。
+-   zsh に Homebrew / OpenJDK / Ruby 向けの処理が生成される。
     alacritty は `option_as_alt` + Alt+Backslash の分岐が入る。
 -   wezterm の `default_prog` は OS 既定のまま(Windows のみ pwsh 分岐)。
 -   git の credential helper は `osxkeychain` へ分岐する。
@@ -149,7 +149,7 @@ zshでは次の分担を使用する。
 
 ### Linux Server
 
--   `role=server` により GUI ツール(alacritty / wezterm / zathura / goneovim /
+-   `role=server` により GUI ツール(alacritty / wezterm / goneovim /
     `.xprofile` / mozc デスクトップエントリ)は配備されない。
 -   シークレット取得先は gopass を想定する(`secrets.backend` で明示可能)。
     Secret Service が無い環境では keyring バックエンドが使えないため、
