@@ -7,6 +7,14 @@ targets:
 dependencies:
   apm:
     - herdrdev/herdr/skills/herdr
+    - mattpocock/skills/skills/productivity/grilling
+    - cursor/plugins/pstack/skills/principle-laziness-protocol
+    - cursor/plugins/pstack/skills/principle-redesign-from-first-principles
+    - cursor/plugins/pstack/skills/principle-attack-the-premise
+    - cursor/plugins/pstack/skills/principle-experience-first
+    - cursor/plugins/pstack/skills/principle-exhaust-the-design-space
+    - cursor/plugins/pstack/skills/principle-boundary-discipline
+    - cursor/plugins/pstack/skills/principle-test-behavior-not-implementation
   mcp: []
 includes: auto
 scripts: {}
