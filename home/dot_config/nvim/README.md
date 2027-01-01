@@ -16,7 +16,6 @@
 | `spell` | スペルチェック用辞書 |
 
 環境差分はchezmoiの`nvim.*` data、`variant`、`role`、OS情報から生成される。
-WSLでSumatraPDFを使う場合だけ`~/.local/bin/sumatrapdf.sh`も配備される。
 
 snippetsの文法やテンプレートは[vim-snippets](https://github.com/honza/vim-snippets)を参照。
 

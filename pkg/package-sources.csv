@@ -1,12 +1,10 @@
 tool,macos,arch,ubuntu,windows
 7zip,brew,pacman,apt,scoop
-adobe-acrobat-reader,,,,winget
 alacritty,brew,pacman,apt,winget
 apm,brew,aur,installer,scoop
 archlinux-wallpaper,,pacman,,
 base-devel,,pacman,,
 bat,brew,pacman,apt,scoop
-biber,,pacman,,
 blueberry,,pacman,,
 bluez,,pacman,,
 bluez-utils,,pacman,,
@@ -38,11 +36,9 @@ fcitx5-qt,,pacman,,
 fd,brew,pacman,apt,scoop
 firefox,,pacman,,winget
 font-manager,,pacman,,
-foxit-pdf-reader,,,,scoop
 fzf,brew,pacman,apt,scoop
 gdrive,,aur,,
 gh,brew,pacman,apt,scoop
-ghostscript,,pacman,apt,
 gibo,brew,aur,installer,scoop
 git,brew,pacman,apt,winget
 glow,,pacman,snap,
@@ -80,7 +76,6 @@ noto-fonts-cjk,,pacman,,
 noto-fonts-emoji,,pacman,,
 noto-fonts-extra,,pacman,,
 nvy,,,,scoop
-okular,,,,scoop
 pacman-contrib,,pacman,,
 pavucontrol,,pacman,,
 perl,,,,scoop
@@ -107,7 +102,6 @@ sumatrapdf,,,,winget
 swww,,pacman,,
 tealdeer,brew,pacman,apt,
 terminal-icons,,,,scoop
-texlive,,pacman,apt,
 thunderbird,,,,winget
 tmux,,pacman,apt,
 tre-command,brew,aur,apt,
@@ -132,7 +126,7 @@ wofi,,pacman,,
 xdg-user-dirs,,pacman,,
 xdg-utils,,pacman,,
 xdotool,,pacman,apt,
-zathura,,pacman,apt,
+zathura,,pacman,,
 zed,,pacman,,
 zellij,brew,pacman,apt,scoop
 zoom,,,,winget

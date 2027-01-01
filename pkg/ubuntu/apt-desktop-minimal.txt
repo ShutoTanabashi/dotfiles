@@ -4,5 +4,3 @@ seahorse
 vivaldi
 vlc
 xdotool
-zathura
-zathura-pdf-poppler

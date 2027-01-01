@@ -1,6 +1,5 @@
 base-devel
 bat
-biber
 bluez
 bluez-utils
 chafa
@@ -13,7 +12,6 @@ eza
 fastfetch
 fd
 fzf
-ghostscript
 git
 github-cli
 git-delta
@@ -40,9 +38,6 @@ rumdl
 sheldon
 sudo
 tealdeer
-texlive
-texlive-langgreek
-texlive-langjapanese
 tmux
 vim
 wget
