@@ -9,8 +9,7 @@ desktop / full の例。各 profile の合成規則は [../README.md](../README.
 ```sh
 cat apt-server-minimal.txt apt-server-full.txt \
   apt-desktop-minimal.txt | xargs -r sudo apt install -y
-cat snap-server-minimal.txt snap-desktop-minimal.txt | \
-  xargs -r sudo snap install
+cat snap-desktop-minimal.txt | xargs -r sudo snap install
 cat snap-classic-server-minimal.txt | xargs -r sudo snap install --classic
 ```
 

@@ -27,7 +27,6 @@ msys2_bash = "C:\\msys64\\usr\\bin\\bash.exe"
 [nvim]
 python3_host_prog = "python3"
 guifont_size = 13
-markdown_preview = "preview"
 
 [nvim.languages]
 rust = false

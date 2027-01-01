@@ -41,7 +41,6 @@ gdrive,,aur,,
 gh,brew,pacman,apt,scoop
 gibo,brew,aur,installer,scoop
 git,brew,pacman,apt,winget
-glow,,pacman,snap,
 gnome-keyring,,pacman,apt,
 go,,pacman,apt,scoop
 goneovim,,aur,,scoop

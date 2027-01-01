@@ -15,7 +15,6 @@ fzf
 git
 github-cli
 git-delta
-glow
 go
 gopass
 gnome-keyring
