@@ -2,3 +2,5 @@ Git.Git
 ImageMagick.ImageMagick
 Microsoft.PowerShell
 Microsoft.VisualStudio.2022.BuildTools
+rvben.rumdl
+tree-sitter.tree-sitter-cli

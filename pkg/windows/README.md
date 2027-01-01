@@ -15,6 +15,16 @@ Get-Content msys2-server-minimal.txt |
   ForEach-Object { & C:\msys64\usr\bin\bash.exe -lc "pacman -S --needed --noconfirm $_" }
 ```
 
+## Cargo
+
+`common/cargo-server-minimal.txt` と `cargo-server-minimal.txt` のツールを Cargo で
+導入する。
+
+```powershell
+Get-Content ../common/cargo-server-minimal.txt, cargo-server-minimal.txt |
+  ForEach-Object { cargo install $_ }
+```
+
 ## APM
 
 APM (Agent Package Manager) は Scoop を優先して導入する。初回のみ APM の

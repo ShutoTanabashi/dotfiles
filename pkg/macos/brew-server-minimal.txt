@@ -10,10 +10,13 @@ gibo
 git
 herdr
 libsixel
+md-tui
 microsoft/apm/apm
 node
 p7zip
+rumdl
 ripgrep
 tealdeer
 tre-command
+tree-sitter-cli
 wget

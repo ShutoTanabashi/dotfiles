@@ -1,0 +1,6 @@
+tool,macos,arch,ubuntu,windows
+cargo-binstall,cargo,cargo,cargo,cargo
+cargo-update,cargo,cargo,cargo,cargo
+md-tui,brew,cargo,cargo,cargo
+rumdl,brew,pacman,cargo,winget
+tree-sitter-cli,brew,cargo,cargo,winget

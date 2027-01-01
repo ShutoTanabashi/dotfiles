@@ -13,6 +13,11 @@
 | `arch/` | Arch Linux（WSL を含む） | pacman、AUR ヘルパー |
 | `windows/` | Windows | Scoop、winget、MSYS2 |
 
+## ツールとマネージャー
+
+ツールごとにどの OS でどのパッケージマネージャーを使うかは
+[package-sources.csv](package-sources.csv) で管理する。
+
 ## プロファイルの合成
 
 ファイル名は `<manager>-<role>-<variant>.txt` とする。存在するファイルだけを、次の
@@ -29,4 +34,4 @@
 表示・デスクトップ連携の差分、`*-full` は対応する chezmoi full 構成の追加分だけを
 持つ。したがって desktop は server の、full は minimal のスーパーセットになる。
 
-各 OS の導入コマンドと手動手順は、配下の README を参照する。
+各 OS・共通領域の導入コマンドと手動手順は、配下の README を参照する。
