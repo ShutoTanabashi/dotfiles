@@ -1,0 +1,21 @@
+local is_desktop = {{ eq .role "desktop" }}
+
+return {
+  "brianhuster/live-preview.nvim",
+  dependencies = {
+    "nvim-telescope/telescope.nvim",
+  },
+  enabled = function()
+    local uname = vim.loop.os_uname()
+    if not is_desktop then
+      return false
+    end
+    -- WSL is admitted here as Linux via WSLg's WAYLAND_DISPLAY; no dedicated WSL check.
+    if uname.sysname == "Linux" then
+      return vim.env.DISPLAY ~= nil or vim.env.WAYLAND_DISPLAY ~= nil
+    end
+    return true
+  end,
+  cond = vim.g.vscode ~= 1,
+  ft = { "markdown", "html", "asciidoc", "svg" },
+}
