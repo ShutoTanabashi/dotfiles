@@ -91,7 +91,6 @@ PACKAGE_ALIASES = {
 DOCUMENTED_ONLY = {
     ("apm", "windows", "scoop"),
     ("gibo", "ubuntu", "installer"),
-    ("herdr", "ubuntu", "installer"),
     ("herdr", "windows", "installer"),
     ("wezterm", "ubuntu", "installer"),
 }

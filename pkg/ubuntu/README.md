@@ -39,7 +39,7 @@ APM の管理方針は
 Herdr は公式インストーラーを使用して導入する。
 
 ```sh
-curl -fsSL https://herdr.dev/install.sh | sh
+sh installers/server-minimal/herdr-install.sh
 ```
 
 ## Gibo
