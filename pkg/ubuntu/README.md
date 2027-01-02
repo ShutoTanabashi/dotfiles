@@ -52,8 +52,8 @@ sh installers/server-minimal/gibo-install.sh
 
 ## WezTerm
 
-公式リリースの Ubuntu 向け `.deb` パッケージをダウンロードして導入する。
+WezTerm は公式の APT リポジトリを使用して nightly バージョンを導入する。
 
 ```sh
-sudo apt install ./wezterm-*.Ubuntu*.deb
+sh installers/desktop-minimal/wezterm-install.sh
 ```

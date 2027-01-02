@@ -91,7 +91,6 @@ PACKAGE_ALIASES = {
 DOCUMENTED_ONLY = {
     ("apm", "windows", "scoop"),
     ("herdr", "windows", "installer"),
-    ("wezterm", "ubuntu", "installer"),
 }
 DOCUMENTED_ONLY.update(
     (tool, os_name, "mise")
