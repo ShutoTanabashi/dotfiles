@@ -88,9 +88,7 @@ PACKAGE_ALIASES = {
 }
 
 # These tools are installed by commands in an OS README instead of a txt list.
-DOCUMENTED_ONLY = {
-    ("herdr", "windows", "installer"),
-}
+DOCUMENTED_ONLY = set()
 DOCUMENTED_ONLY.update(
     (tool, os_name, "mise")
     for tool in ("marp", "neovim-node-provider", "node")

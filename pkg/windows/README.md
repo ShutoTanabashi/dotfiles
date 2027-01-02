@@ -42,5 +42,5 @@ APM の管理方針は
 Herdr は公式インストーラーで導入する。
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://herdr.dev/install.ps1 | iex"
+.\installers\server-minimal\herdr-install.ps1
 ```
