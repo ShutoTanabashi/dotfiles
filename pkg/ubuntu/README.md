@@ -28,8 +28,7 @@ cat ../common/cargo-server-minimal.txt cargo-server-minimal.txt | \
 APM (Agent Package Manager) は公式インストーラーを使用して導入する。
 
 ```sh
-curl -sSL https://aka.ms/apm-unix | sh
-apm --version
+sh installers/server-minimal/apm-install.sh
 ```
 
 APM の管理方針は
@@ -40,7 +39,7 @@ APM の管理方針は
 Herdr は公式インストーラーを使用して導入する。
 
 ```sh
-curl -fsSL https://herdr.dev/install.sh | sh
+sh installers/server-minimal/herdr-install.sh
 ```
 
 ## Gibo
@@ -48,13 +47,13 @@ curl -fsSL https://herdr.dev/install.sh | sh
 Ubuntu のパッケージには `gibo` がないため、Go で導入する。
 
 ```sh
-go install github.com/simonwhitaker/gibo@latest
+sh installers/server-minimal/gibo-install.sh
 ```
 
 ## WezTerm
 
-公式リリースの Ubuntu 向け `.deb` パッケージをダウンロードして導入する。
+WezTerm は公式の APT リポジトリを使用して nightly バージョンを導入する。
 
 ```sh
-sudo apt install ./wezterm-*.Ubuntu*.deb
+sh installers/desktop-minimal/wezterm-install.sh
 ```
