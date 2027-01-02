@@ -27,20 +27,11 @@ Get-Content ../common/cargo-server-minimal.txt, cargo-server-minimal.txt |
 
 ## APM
 
-APM (Agent Package Manager) は Scoop を優先して導入する。初回のみ APM の
-bucket を追加する。
+APM (Agent Package Manager) は Scoop を優先して導入する。Scoop を
+使用できない場合だけ、公式インストーラーを使用する。
 
 ```powershell
-scoop bucket add apm https://github.com/microsoft/scoop-apm
-scoop install apm
-apm --version
-```
-
-Scoop を利用できない場合だけ、公式インストーラーを使用する。
-
-```powershell
-irm https://aka.ms/apm-windows | iex
-apm --version
+.\installers\server-minimal\apm-install.ps1
 ```
 
 APM の管理方針は

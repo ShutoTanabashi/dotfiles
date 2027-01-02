@@ -89,7 +89,6 @@ PACKAGE_ALIASES = {
 
 # These tools are installed by commands in an OS README instead of a txt list.
 DOCUMENTED_ONLY = {
-    ("apm", "windows", "scoop"),
     ("herdr", "windows", "installer"),
 }
 DOCUMENTED_ONLY.update(
