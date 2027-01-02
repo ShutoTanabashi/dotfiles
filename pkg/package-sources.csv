@@ -52,7 +52,6 @@ hwmonitor,,,,winget
 ibus-mozc,,aur,,
 imagemagick,brew,pacman,apt,winget
 innounp,,,,scoop
-julia,,,,scoop
 kensington-works,,,,winget
 libsixel,brew,,,
 lua,brew,pacman,apt,scoop
@@ -79,9 +78,7 @@ noto-fonts-extra,,pacman,,
 nvy,,,,scoop
 pacman-contrib,,pacman,,
 pavucontrol,,pacman,,
-perl,,,,scoop
 perl-file-mimeinfo,,pacman,,
-php,,,,scoop
 pipewire-pulse,,pacman,,
 posh-git,,,,scoop
 powershell,,,,winget
@@ -90,7 +87,6 @@ python-pynvim,,pacman,,
 qt6-wayland,,pacman,,
 rclone,,pacman,apt,
 ripgrep,brew,pacman,apt,scoop
-rstudio,,,,scoop
 rufus,,,,winget
 rumdl,brew,pacman,cargo,winget
 scoop-completion,,,,scoop
@@ -128,7 +124,6 @@ xdg-user-dirs,,pacman,,
 xdg-utils,,pacman,,
 xdotool,,pacman,apt,
 zathura,,pacman,,
-zed,,pacman,,
 zellij,brew,pacman,apt,scoop
 zoom,,,,winget
 zsh,,pacman,apt,

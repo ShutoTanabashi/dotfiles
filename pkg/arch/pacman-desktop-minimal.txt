@@ -24,4 +24,3 @@ xdg-user-dirs
 xdotool
 zathura
 zathura-pdf-mupdf
-zed
