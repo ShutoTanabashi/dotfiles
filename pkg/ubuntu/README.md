@@ -47,7 +47,7 @@ sh installers/server-minimal/herdr-install.sh
 Ubuntu のパッケージには `gibo` がないため、Go で導入する。
 
 ```sh
-go install github.com/simonwhitaker/gibo@latest
+sh installers/server-minimal/gibo-install.sh
 ```
 
 ## WezTerm

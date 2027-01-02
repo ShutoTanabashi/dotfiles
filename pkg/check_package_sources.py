@@ -90,7 +90,6 @@ PACKAGE_ALIASES = {
 # These tools are installed by commands in an OS README instead of a txt list.
 DOCUMENTED_ONLY = {
     ("apm", "windows", "scoop"),
-    ("gibo", "ubuntu", "installer"),
     ("herdr", "windows", "installer"),
     ("wezterm", "ubuntu", "installer"),
 }
