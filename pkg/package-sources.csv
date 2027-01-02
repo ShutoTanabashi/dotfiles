@@ -1,6 +1,6 @@
 tool,macos,arch,ubuntu,windows
 7zip,brew,pacman,apt,scoop
-alacritty,brew,pacman,apt,winget
+alacritty,installer,pacman,apt,winget
 apm,brew,aur,installer,installer
 archlinux-wallpaper,,pacman,,
 base-devel,,pacman,,

@@ -9,11 +9,13 @@ cat brew-server-minimal.txt brew-server-full.txt | xargs brew install
 
 ## Alacritty
 
-`brew-server-minimal.txt` の `alacritty` は、Homebrew の cask が Gatekeeper
-チェックを理由に無効化されているため、`brew install` では導入できない。新規導入時は
-公式サイトから配布されている `.dmg` を優先して導入する。
+Homebrew の cask は Gatekeeper チェックを理由に無効化されているため、
+`brew install` では導入できない。新規導入時は公式サイトから配布されている
+`.dmg` を使用する。
 
-- [Alacritty 公式サイト](https://alacritty.org/)
+```sh
+sh installers/desktop-minimal/alacritty-install.sh
+```
 
 ## Cargo
 
