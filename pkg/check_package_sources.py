@@ -89,7 +89,6 @@ PACKAGE_ALIASES = {
 
 # These tools are installed by commands in an OS README instead of a txt list.
 DOCUMENTED_ONLY = {
-    ("apm", "ubuntu", "installer"),
     ("apm", "windows", "scoop"),
     ("gibo", "ubuntu", "installer"),
     ("herdr", "ubuntu", "installer"),
@@ -169,6 +168,44 @@ def read_entries(pkg_dir: Path) -> tuple[list[Entry], list[str]]:
     return entries, errors
 
 
+def read_installers(
+    pkg_dir: Path,
+) -> tuple[dict[tuple[str, str, str], Path], list[str]]:
+    installers: dict[tuple[str, str, str], Path] = {}
+    errors: list[str] = []
+    for path in sorted(pkg_dir.glob("*/installers/*/*")):
+        if not path.is_file():
+            continue
+        parts = path.relative_to(pkg_dir).parts
+        os_name = parts[0]
+        layer = parts[2]
+        if layer not in PROFILES:
+            errors.append(f"{path}: unrecognized installer layer {layer!r}")
+            continue
+        tool = ""
+        extension = ""
+        for suffix, ext in (("-install.sh", "sh"), ("-install.ps1", "ps1")):
+            if path.name.endswith(suffix):
+                tool = path.name[: -len(suffix)]
+                extension = ext
+                break
+        if not tool or os_name not in OSES:
+            errors.append(f"{path}: unrecognized installer script filename")
+            continue
+        expected = "ps1" if os_name == "windows" else "sh"
+        if extension != expected:
+            errors.append(
+                f"{path}: installer script must use .{expected} for {os_name}"
+            )
+            continue
+        key = (tool, os_name, "installer")
+        if key in installers:
+            errors.append(f"{path}: duplicate installer script for {tool}/{os_name}")
+            continue
+        installers[key] = path
+    return installers, errors
+
+
 def read_sources(csv_path: Path) -> tuple[dict[str, dict[str, str]], list[str]]:
     errors: list[str] = []
     rows: dict[str, dict[str, str]] = {}
@@ -213,8 +250,9 @@ def check(pkg_dir: Path) -> tuple[list[str], int, int]:
     csv_path = pkg_dir / "package-sources.csv"
     entries, entry_errors = read_entries(pkg_dir)
     rows, row_errors = read_sources(csv_path)
-    errors = [*entry_errors, *row_errors]
-    if entry_errors or row_errors:
+    installers, installer_errors = read_installers(pkg_dir)
+    errors = [*entry_errors, *row_errors, *installer_errors]
+    if entry_errors or row_errors or installer_errors:
         return errors, len(entries), len(rows)
 
     by_tool_os_manager: dict[tuple[str, str, str], list[Entry]] = defaultdict(list)
@@ -248,15 +286,27 @@ def check(pkg_dir: Path) -> tuple[list[str], int, int]:
                 referenced_tools.add(tool)
                 continue
             if manager == "installer":
-                errors.append(
-                    f"{csv_path}: undocumented installer entry {tool}/{os_name}"
-                )
+                if key not in installers:
+                    errors.append(
+                        f"{csv_path}: installer entry {tool}/{os_name} "
+                        "has no matching installer script"
+                    )
+                else:
+                    referenced_tools.add(tool)
                 continue
             if key not in by_tool_os_manager:
                 errors.append(
                     f"{csv_path}: CSV entry {tool}/{os_name}={manager} "
                     "has no matching package list entry"
                 )
+
+    for (tool, os_name, _manager), path in installers.items():
+        row = rows.get(tool)
+        if row is None or row[os_name] != "installer":
+            errors.append(
+                f"{path}: installer script has no matching CSV entry "
+                f"{tool}/{os_name}=installer"
+            )
 
     for tool in rows.keys() - referenced_tools:
         errors.append(f"{csv_path}: tool {tool!r} has no package or documented install")

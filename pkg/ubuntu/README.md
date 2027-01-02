@@ -28,8 +28,7 @@ cat ../common/cargo-server-minimal.txt cargo-server-minimal.txt | \
 APM (Agent Package Manager) は公式インストーラーを使用して導入する。
 
 ```sh
-curl -sSL https://aka.ms/apm-unix | sh
-apm --version
+sh installers/server-minimal/apm-install.sh
 ```
 
 APM の管理方針は

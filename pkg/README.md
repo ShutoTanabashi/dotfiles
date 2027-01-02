@@ -31,6 +31,12 @@
 python3 pkg/check_package_sources.py
 ```
 
+## 専用インストーラ
+
+パッケージリストに含まれないツールは、`pkg/<os>/installers/<layer>/` に
+スクリプトとして用意し、CSV では `installer` と表す。`<layer>` は
+プロファイル合成の層名であり、実行手順は各 OS の README を参照する。
+
 ## プロファイルの合成
 
 ファイル名は `<manager>-<role>-<variant>.txt` とする。存在するファイルだけを、次の
