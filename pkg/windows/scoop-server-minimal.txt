@@ -13,14 +13,11 @@ gh
 gibo
 go
 innounp
-julia
 lua
 luajit
 luarocks
 make
 neovim
-perl
-php
 posh-git
 ripgrep
 scoop-completion

@@ -1,4 +1,3 @@
 goneovim
 neovide
 nvy
-rstudio
