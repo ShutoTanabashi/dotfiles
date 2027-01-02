@@ -21,27 +21,6 @@ snippetsの文法やテンプレートは[vim-snippets](https://github.com/honza
 
 ## 追加でインストールが必要なもの
 
-### markdown-preview.nvim
-
-[markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim)では、
-`lazy.nvim`のプラグイン設定に次のbuild処理を指定している。
-
-```lua
-build = "cd app && npm install",
-```
-
-この処理はプラグインの初回インストール時と更新時に自動実行されるため、
-Node.jsとnpmが利用できれば手動での初期セットアップは不要。
-依存パッケージのインストールに失敗した場合や、再構築する場合だけ、
-Neovim上で次のコマンドを実行する。
-
-```vim
-:Lazy build markdown-preview.nvim
-```
-
-完了後、Markdownファイルを開いて`:MarkdownPreview`を実行し、
-ブラウザでプレビューが表示されることを確認する。
-
 ### Rust LSP 関連ツール
 
 [mason.nvim](https://github.com/williamboman/mason.nvim)と
