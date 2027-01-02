@@ -18,7 +18,6 @@ lua
 luajit
 luarocks
 make
-marp
 neovim
 perl
 php

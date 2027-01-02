@@ -62,13 +62,15 @@ make,,,,scoop
 mako,,pacman,,
 man-db,,pacman,,
 man-pages,,pacman,,
-marp,brew,aur,npm,scoop
+marp,mise,mise,mise,mise
 md-tui,brew,cargo,cargo,cargo
+mise,brew,pacman,snap-classic,winget
 neovide,,pacman,,scoop
 neovim,brew,pacman,snap-classic,scoop
+neovim-node-provider,mise,mise,mise,mise
 nftables,,pacman,,
 niri,,pacman,,
-node,brew,pacman,apt,
+node,mise,mise,mise,mise
 notion,,,,winget
 noto-fonts,,pacman,,
 noto-fonts-cjk,,pacman,,

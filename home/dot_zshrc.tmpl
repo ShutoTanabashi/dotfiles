@@ -164,6 +164,11 @@ path=("$HOME/.local/bin" $path)
 [[ -d "$HOME/.opencode/bin" ]] && path=("$HOME/.opencode/bin" $path)
 [[ -r "$HOME/.local/bin/env" ]] && source "$HOME/.local/bin/env"
 
+# mise shims for Node.js and npm-managed CLI tools.
+if (( $+commands[mise] )); then
+	eval "$(mise activate zsh --shims)"
+fi
+
 if (( $+commands[bat] || $+commands[batcat] )); then
 	export BAT_THEME="ansi"
 fi

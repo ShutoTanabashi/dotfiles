@@ -1,0 +1,12 @@
+# >>> chezmoi 管理下: このファイルは chezmoi で管理されています。直接編集せず、source state を編集して `chezmoi apply` で反映してください。
+{{ if eq .chezmoi.os "darwin" -}}
+# Set PATH, MANPATH, etc., for Homebrew.
+if [[ -x /opt/homebrew/bin/brew ]]; then
+	eval "$(/opt/homebrew/bin/brew shellenv)"
+fi
+{{ end -}}
+# mise shims for login and non-interactive shells.
+if (( $+commands[mise] )); then
+	eval "$(mise activate zsh --shims)"
+fi
+# <<< ここまで chezmoi 管理下。以降に追記された内容は chezmoi の管理範囲外です。

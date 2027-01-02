@@ -19,8 +19,6 @@ golang
 imagemagick
 lua5.1
 luarocks
-nodejs
-npm
 rclone
 ripgrep
 p7zip-full

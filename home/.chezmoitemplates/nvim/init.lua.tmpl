@@ -8,6 +8,15 @@ local python3_host_prog = vim.fn.exepath({{ .nvim.python3_host_prog | quote }})
 if python3_host_prog ~= "" then
   vim.g.python3_host_prog = python3_host_prog
 end
+if vim.fn.executable("mise") == 1 then
+  local mise_prefix = vim.fn.systemlist({ "mise", "where", "npm:neovim" })[1]
+  if vim.v.shell_error == 0 and mise_prefix then
+    local node_host = vim.fs.joinpath(mise_prefix, "node_modules", "neovim", "bin", "cli.js")
+    if vim.fn.filereadable(node_host) == 1 then
+      vim.g.node_host_prog = node_host
+    end
+  end
+end
 vim.g.loaded_ruby_provider = 0
 vim.g.loaded_perl_provider = 0
 

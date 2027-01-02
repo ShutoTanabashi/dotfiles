@@ -22,6 +22,7 @@ MANAGERS = {
     "winget",
     "msys2",
     "cargo",
+    "mise",
     "npm",
     "installer",
 }
@@ -64,6 +65,7 @@ PACKAGE_ALIASES = {
     "kensington-works": ("Kensington.KensingtonWorks",),
     "lua": ("lua51", "lua5.1"),
     "marp": ("marp-cli",),
+    "mise": ("jdx.mise",),
     "neovim": ("nvim",),
     "node": ("nodejs", "npm"),
     "notion": ("Notion.Notion",),
@@ -92,9 +94,13 @@ DOCUMENTED_ONLY = {
     ("gibo", "ubuntu", "installer"),
     ("herdr", "ubuntu", "installer"),
     ("herdr", "windows", "installer"),
-    ("marp", "ubuntu", "npm"),
     ("wezterm", "ubuntu", "installer"),
 }
+DOCUMENTED_ONLY.update(
+    (tool, os_name, "mise")
+    for tool in ("marp", "neovim-node-provider", "node")
+    for os_name in OSES
+)
 
 
 @dataclass(frozen=True)
