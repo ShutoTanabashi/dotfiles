@@ -15,6 +15,8 @@ dependencies:
     - cursor/plugins/pstack/skills/principle-exhaust-the-design-space
     - cursor/plugins/pstack/skills/principle-boundary-discipline
     - cursor/plugins/pstack/skills/principle-test-behavior-not-implementation
+    - cursor/plugins/pstack/skills/in-your-own-words
+    - cursor/plugins/pstack/skills/bro
   mcp: []
 includes: auto
 scripts: {}
